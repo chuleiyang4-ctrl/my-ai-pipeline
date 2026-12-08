@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-07T05:40:20Z",
+  "updated_at": "2026-12-08T09:21:17Z",
   "total": 15,
   "cards": [
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s...",
+      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
+      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "category": "AI应用",
+      "reasoned_at": "2026-12-08T09:21:16Z",
+      "is_fallback": true,
+      "confidence": 81,
+      "prediction_id": "pred_20261208_001",
+      "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
+      "verify_deadline": "2027-06-06"
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he...",
+      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
+      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "category": "AI应用",
+      "reasoned_at": "2026-12-08T09:21:16Z",
+      "is_fallback": true,
+      "confidence": 75,
+      "prediction_id": "pred_20261208_002",
+      "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
+      "verify_deadline": "2027-06-06"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to...",
+      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
+      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "category": "AI应用",
+      "reasoned_at": "2026-12-08T09:21:16Z",
+      "is_fallback": true,
+      "confidence": 83,
+      "prediction_id": "pred_20261208_003",
+      "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
+      "verify_deadline": "2027-06-06"
+    },
     {
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of...",
@@ -9,12 +51,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:18Z",
+      "reasoned_at": "2026-12-08T09:21:16Z",
       "is_fallback": true,
-      "confidence": 71,
-      "prediction_id": "pred_20261207_001",
+      "confidence": 80,
+      "prediction_id": "pred_20261208_004",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -23,12 +65,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:16Z",
       "is_fallback": true,
-      "confidence": 75,
-      "prediction_id": "pred_20261207_002",
+      "confidence": 74,
+      "prediction_id": "pred_20261208_005",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "Air-breathing engines are in a race for the lowest Earth orbits",
@@ -37,12 +79,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:16Z",
       "is_fallback": true,
-      "confidence": 78,
-      "prediction_id": "pred_20261207_003",
+      "confidence": 68,
+      "prediction_id": "pred_20261208_006",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "Rethinking governance for AI at scale",
@@ -51,12 +93,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:16Z",
       "is_fallback": true,
-      "confidence": 79,
-      "prediction_id": "pred_20261207_004",
+      "confidence": 83,
+      "prediction_id": "pred_20261208_007",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "Building for two complementary modes of AI work",
@@ -65,12 +107,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:16Z",
       "is_fallback": true,
-      "confidence": 68,
-      "prediction_id": "pred_20261207_005",
+      "confidence": 78,
+      "prediction_id": "pred_20261208_008",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "The Download: A renewables power couple and encryption alarm bells",
@@ -79,12 +121,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:17Z",
       "is_fallback": true,
-      "confidence": 81,
-      "prediction_id": "pred_20261207_006",
+      "confidence": 72,
+      "prediction_id": "pred_20261208_009",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "How renewables can work together for cheaper power",
@@ -93,54 +135,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
-      "is_fallback": true,
-      "confidence": 76,
-      "prediction_id": "pred_20261207_007",
-      "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
-    },
-    {
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to...",
-      "first_order_impact": "Direct market movement expected for entities related to: AI基础设施",
-      "second_order_reasoning": "Ripple effects across the AI基础设施 value chain may create new opportunities or risks for adjacent sectors.",
-      "source_url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "category": "AI基础设施",
-      "reasoned_at": "2026-12-07T05:40:19Z",
-      "is_fallback": true,
-      "confidence": 78,
-      "prediction_id": "pred_20261207_008",
-      "verify_metric": "Technology adoption rate and market dynamics for AI基础设施 sector",
-      "verify_deadline": "2027-06-05"
-    },
-    {
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace...",
-      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
-      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
-      "source_url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:17Z",
       "is_fallback": true,
       "confidence": 75,
-      "prediction_id": "pred_20261207_009",
+      "prediction_id": "pred_20261208_010",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
-    },
-    {
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and...",
-      "first_order_impact": "Direct market movement expected for entities related to: 基础模型",
-      "second_order_reasoning": "Ripple effects across the 基础模型 value chain may create new opportunities or risks for adjacent sectors.",
-      "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "category": "基础模型",
-      "reasoned_at": "2026-12-07T05:40:19Z",
-      "is_fallback": true,
-      "confidence": 86,
-      "prediction_id": "pred_20261207_010",
-      "verify_metric": "Technology adoption rate and market dynamics for 基础模型 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
@@ -149,12 +149,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:17Z",
       "is_fallback": true,
-      "confidence": 79,
-      "prediction_id": "pred_20261207_011",
+      "confidence": 78,
+      "prediction_id": "pred_20261208_011",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "When agents act on their own, governance has to live in the data layer",
@@ -163,12 +163,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:17Z",
       "is_fallback": true,
-      "confidence": 77,
-      "prediction_id": "pred_20261207_012",
+      "confidence": 73,
+      "prediction_id": "pred_20261208_012",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "Orchestration is the new challenge for CX in the age of AI agents",
@@ -177,12 +177,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:17Z",
       "is_fallback": true,
-      "confidence": 78,
-      "prediction_id": "pred_20261207_013",
+      "confidence": 71,
+      "prediction_id": "pred_20261208_013",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "VentureBeat names Rob Strechay as its first Lead Analyst, expanding its enterprise AI research push",
@@ -191,12 +191,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/ai/venturebeat-names-rob-strechay-as-its-first-lead-analyst-expanding-its-enterprise-ai-research-push",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:17Z",
       "is_fallback": true,
-      "confidence": 72,
-      "prediction_id": "pred_20261207_014",
+      "confidence": 74,
+      "prediction_id": "pred_20261208_014",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     },
     {
       "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
@@ -205,12 +205,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think",
       "category": "AI应用",
-      "reasoned_at": "2026-12-07T05:40:19Z",
+      "reasoned_at": "2026-12-08T09:21:17Z",
       "is_fallback": true,
-      "confidence": 70,
-      "prediction_id": "pred_20261207_015",
+      "confidence": 73,
+      "prediction_id": "pred_20261208_015",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-05"
+      "verify_deadline": "2027-06-06"
     }
   ]
 }
