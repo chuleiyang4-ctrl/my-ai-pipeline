@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:16:21Z",
+  "updated_at": "2026-12-13T11:08:42Z",
   "total": 15,
   "cards": [
     {
@@ -9,12 +9,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:20Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 77,
-      "prediction_id": "pred_20261212_001",
+      "confidence": 74,
+      "prediction_id": "pred_20261213_001",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
@@ -23,12 +23,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:20Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 81,
-      "prediction_id": "pred_20261212_002",
+      "confidence": 83,
+      "prediction_id": "pred_20261213_002",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "Four not-quite-breakthroughs that will shape 2027",
@@ -37,12 +37,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:20Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 80,
-      "prediction_id": "pred_20261212_003",
+      "confidence": 83,
+      "prediction_id": "pred_20261213_003",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
@@ -51,12 +51,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:20Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 71,
-      "prediction_id": "pred_20261212_004",
+      "confidence": 80,
+      "prediction_id": "pred_20261213_004",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "The Download: An AI doomsday forecast and the end of gas stations",
@@ -65,12 +65,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:20Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 68,
-      "prediction_id": "pred_20261212_005",
+      "confidence": 73,
+      "prediction_id": "pred_20261213_005",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "The EV transition is coming. What happens to gas stations?",
@@ -79,12 +79,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:20Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 80,
-      "prediction_id": "pred_20261212_006",
+      "confidence": 82,
+      "prediction_id": "pred_20261213_006",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
@@ -93,12 +93,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 68,
-      "prediction_id": "pred_20261212_007",
+      "confidence": 72,
+      "prediction_id": "pred_20261213_007",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -107,12 +107,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 70,
-      "prediction_id": "pred_20261212_008",
+      "confidence": 78,
+      "prediction_id": "pred_20261213_008",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "Fraud prevention as a catalyst for growth",
@@ -121,12 +121,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
       "confidence": 76,
-      "prediction_id": "pred_20261212_009",
+      "prediction_id": "pred_20261213_009",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "The Download: AI maps the world, and reverse game theory",
@@ -135,12 +135,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:40Z",
       "is_fallback": true,
-      "confidence": 69,
-      "prediction_id": "pred_20261212_010",
+      "confidence": 75,
+      "prediction_id": "pred_20261213_010",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
@@ -149,12 +149,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:41Z",
       "is_fallback": true,
-      "confidence": 76,
-      "prediction_id": "pred_20261212_011",
+      "confidence": 78,
+      "prediction_id": "pred_20261213_011",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "When agents act on their own, governance has to live in the data layer",
@@ -163,12 +163,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:41Z",
       "is_fallback": true,
-      "confidence": 76,
-      "prediction_id": "pred_20261212_012",
+      "confidence": 69,
+      "prediction_id": "pred_20261213_012",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "Orchestration is the new challenge for CX in the age of AI agents",
@@ -177,12 +177,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:41Z",
       "is_fallback": true,
-      "confidence": 83,
-      "prediction_id": "pred_20261212_013",
+      "confidence": 79,
+      "prediction_id": "pred_20261213_013",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "VentureBeat names Rob Strechay as its first Lead Analyst, expanding its enterprise AI research push",
@@ -191,12 +191,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/ai/venturebeat-names-rob-strechay-as-its-first-lead-analyst-expanding-its-enterprise-ai-research-push",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:41Z",
       "is_fallback": true,
-      "confidence": 77,
-      "prediction_id": "pred_20261212_014",
+      "confidence": 83,
+      "prediction_id": "pred_20261213_014",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     },
     {
       "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
@@ -205,12 +205,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think",
       "category": "AI应用",
-      "reasoned_at": "2026-12-12T13:16:21Z",
+      "reasoned_at": "2026-12-13T11:08:41Z",
       "is_fallback": true,
-      "confidence": 70,
-      "prediction_id": "pred_20261212_015",
+      "confidence": 79,
+      "prediction_id": "pred_20261213_015",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-10"
+      "verify_deadline": "2027-06-11"
     }
   ]
 }
