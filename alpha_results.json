@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-18T03:33:27Z",
+  "updated_at": "2026-12-19T03:29:03Z",
   "total": 15,
   "cards": [
+    {
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The...",
+      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
+      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "category": "AI应用",
+      "reasoned_at": "2026-12-19T03:29:02Z",
+      "is_fallback": true,
+      "confidence": 77,
+      "prediction_id": "pred_20261219_001",
+      "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
+      "verify_deadline": "2027-06-17"
+    },
+    {
+      "title": "Why people aren’t always on board with longevity research",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as...",
+      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
+      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "category": "AI应用",
+      "reasoned_at": "2026-12-19T03:29:02Z",
+      "is_fallback": true,
+      "confidence": 77,
+      "prediction_id": "pred_20261219_002",
+      "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
+      "verify_deadline": "2027-06-17"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic...",
+      "first_order_impact": "Direct market movement expected for entities related to: AI基础设施",
+      "second_order_reasoning": "Ripple effects across the AI基础设施 value chain may create new opportunities or risks for adjacent sectors.",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "category": "AI基础设施",
+      "reasoned_at": "2026-12-19T03:29:02Z",
+      "is_fallback": true,
+      "confidence": 68,
+      "prediction_id": "pred_20261219_003",
+      "verify_metric": "Technology adoption rate and market dynamics for AI基础设施 sector",
+      "verify_deadline": "2027-06-17"
+    },
     {
       "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
       "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s...",
@@ -9,12 +51,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:02Z",
       "is_fallback": true,
-      "confidence": 68,
-      "prediction_id": "pred_20261218_001",
+      "confidence": 82,
+      "prediction_id": "pred_20261219_004",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
@@ -23,12 +65,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:02Z",
       "is_fallback": true,
-      "confidence": 78,
-      "prediction_id": "pred_20261218_002",
+      "confidence": 69,
+      "prediction_id": "pred_20261219_005",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "Why is the world so worried about China’s control of rare earths?",
@@ -37,12 +79,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:02Z",
       "is_fallback": true,
-      "confidence": 77,
-      "prediction_id": "pred_20261218_003",
+      "confidence": 73,
+      "prediction_id": "pred_20261219_006",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
@@ -51,12 +93,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:02Z",
       "is_fallback": true,
-      "confidence": 75,
-      "prediction_id": "pred_20261218_004",
+      "confidence": 73,
+      "prediction_id": "pred_20261219_007",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
@@ -65,12 +107,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:02Z",
       "is_fallback": true,
-      "confidence": 70,
-      "prediction_id": "pred_20261218_005",
+      "confidence": 73,
+      "prediction_id": "pred_20261219_008",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "Bots have taken over the internet. The data confirms it",
@@ -79,12 +121,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:02Z",
       "is_fallback": true,
-      "confidence": 71,
-      "prediction_id": "pred_20261218_006",
+      "confidence": 77,
+      "prediction_id": "pred_20261219_009",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "Modernizing enterprise infrastructure for AI",
@@ -93,54 +135,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:02Z",
       "is_fallback": true,
-      "confidence": 76,
-      "prediction_id": "pred_20261218_007",
+      "confidence": 77,
+      "prediction_id": "pred_20261219_010",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
-    },
-    {
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to...",
-      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
-      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
-      "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
-      "is_fallback": true,
-      "confidence": 72,
-      "prediction_id": "pred_20261218_008",
-      "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
-    },
-    {
-      "title": "Introducing AI @ Work",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is...",
-      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
-      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
-      "source_url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
-      "is_fallback": true,
-      "confidence": 69,
-      "prediction_id": "pred_20261218_009",
-      "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
-    },
-    {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka...",
-      "first_order_impact": "Direct market movement expected for entities related to: 具身智能",
-      "second_order_reasoning": "Ripple effects across the 具身智能 value chain may create new opportunities or risks for adjacent sectors.",
-      "source_url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "category": "具身智能",
-      "reasoned_at": "2026-12-18T03:33:26Z",
-      "is_fallback": true,
-      "confidence": 82,
-      "prediction_id": "pred_20261218_010",
-      "verify_metric": "Technology adoption rate and market dynamics for 具身智能 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
@@ -149,12 +149,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:03Z",
       "is_fallback": true,
-      "confidence": 72,
-      "prediction_id": "pred_20261218_011",
+      "confidence": 73,
+      "prediction_id": "pred_20261219_011",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "When agents act on their own, governance has to live in the data layer",
@@ -163,12 +163,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:03Z",
       "is_fallback": true,
-      "confidence": 81,
-      "prediction_id": "pred_20261218_012",
+      "confidence": 78,
+      "prediction_id": "pred_20261219_012",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "Orchestration is the new challenge for CX in the age of AI agents",
@@ -177,12 +177,12 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:03Z",
       "is_fallback": true,
-      "confidence": 68,
-      "prediction_id": "pred_20261218_013",
+      "confidence": 79,
+      "prediction_id": "pred_20261219_013",
       "verify_metric": "Technology adoption rate and market dynamics for 金融Agent sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "VentureBeat names Rob Strechay as its first Lead Analyst, expanding its enterprise AI research push",
@@ -191,12 +191,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/ai/venturebeat-names-rob-strechay-as-its-first-lead-analyst-expanding-its-enterprise-ai-research-push",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:03Z",
       "is_fallback": true,
-      "confidence": 75,
-      "prediction_id": "pred_20261218_014",
+      "confidence": 80,
+      "prediction_id": "pred_20261219_014",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     },
     {
       "title": "Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.",
@@ -205,12 +205,12 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think",
       "category": "AI应用",
-      "reasoned_at": "2026-12-18T03:33:26Z",
+      "reasoned_at": "2026-12-19T03:29:03Z",
       "is_fallback": true,
-      "confidence": 77,
-      "prediction_id": "pred_20261218_015",
+      "confidence": 70,
+      "prediction_id": "pred_20261219_015",
       "verify_metric": "Technology adoption rate and market dynamics for AI应用 sector",
-      "verify_deadline": "2027-06-16"
+      "verify_deadline": "2027-06-17"
     }
   ]
 }
