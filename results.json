@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-25T04:09:01Z",
+  "updated_at": "2026-12-26T04:06:53Z",
   "total": 15,
   "cards": [
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching...",
+      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
+      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
+      "source_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "category": "AI应用",
+      "reasoned_at": "2026-12-26T04:06:52Z",
+      "is_fallback": true
+    },
     {
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than...",
@@ -9,7 +19,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:52Z",
       "is_fallback": true
     },
     {
@@ -19,7 +29,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:52Z",
       "is_fallback": true
     },
     {
@@ -29,7 +39,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:52Z",
       "is_fallback": true
     },
     {
@@ -39,7 +49,7 @@
       "second_order_reasoning": "Ripple effects across the 多模态 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "category": "多模态",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:52Z",
       "is_fallback": true
     },
     {
@@ -49,7 +59,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:52Z",
       "is_fallback": true
     },
     {
@@ -59,7 +69,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:52Z",
       "is_fallback": true
     },
     {
@@ -69,7 +79,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:52Z",
       "is_fallback": true
     },
     {
@@ -79,7 +89,7 @@
       "second_order_reasoning": "Ripple effects across the 具身智能 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "category": "具身智能",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:53Z",
       "is_fallback": true
     },
     {
@@ -89,17 +99,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
-      "is_fallback": true
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It...",
-      "first_order_impact": "Direct market movement expected for entities related to: AI应用",
-      "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
-      "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:53Z",
       "is_fallback": true
     },
     {
@@ -109,7 +109,7 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:53Z",
       "is_fallback": true
     },
     {
@@ -119,7 +119,7 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:53Z",
       "is_fallback": true
     },
     {
@@ -129,7 +129,7 @@
       "second_order_reasoning": "Ripple effects across the 金融Agent value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
       "category": "金融Agent",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:53Z",
       "is_fallback": true
     },
     {
@@ -139,7 +139,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/ai/venturebeat-names-rob-strechay-as-its-first-lead-analyst-expanding-its-enterprise-ai-research-push",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:53Z",
       "is_fallback": true
     },
     {
@@ -149,7 +149,7 @@
       "second_order_reasoning": "Ripple effects across the AI应用 value chain may create new opportunities or risks for adjacent sectors.",
       "source_url": "https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think",
       "category": "AI应用",
-      "reasoned_at": "2026-12-25T04:09:01Z",
+      "reasoned_at": "2026-12-26T04:06:53Z",
       "is_fallback": true
     }
   ]
